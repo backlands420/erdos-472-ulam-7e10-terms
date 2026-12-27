@@ -2,7 +2,7 @@
 
 q_1 = 3, q_2 = 5, and q_{n+1} = least prime of the form q_n + q_i − 1 (1 ≤ i ≤ n), candidates in order i = 1, 2, … (OEIS A389713). Open problem; this is a finite, exact computation and does not settle whether the sequence is infinite.
 
-This extends our verified repositories erdos-472-ulam-1e10-terms (submission fhgvqx) and erdos-472-ulam-3e10-terms (submission 7mrhfc) from 3·10^10 to 7·10^10 terms.
+This extends our repositories erdos-472-ulam-1e10-terms (submission fhgvqx, verified) and erdos-472-ulam-3e10-terms (submission 7mrhfc, partial) from 3·10^10 to 7·10^10 terms.
 
 ## Result
 The sequence does not terminate before 7·10^10 terms.
